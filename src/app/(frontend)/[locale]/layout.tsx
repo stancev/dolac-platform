@@ -1,7 +1,11 @@
 import type { Metadata } from 'next'
 import { NextIntlClientProvider, hasLocale } from 'next-intl'
+import { ThemeProvider } from '@/components/providers/ThemeProvider'
 import { notFound } from 'next/navigation'
 import React from 'react'
+import { SiteHeader } from '@/components/navigation/SiteHeader'
+import { SiteFooter } from '@/components/footer/SiteFooter'
+import { SkipLink } from '@/components/navigation/SkipLink'
 
 import { routing } from '@/i18n/routing'
 import { inter, sourceSerif } from '@/lib/fonts'
@@ -31,11 +35,19 @@ export default async function LocaleLayout({ children, params }: Props) {
     <html
       lang={locale === 'sr' ? 'sr-Latn' : locale}
       className={`${inter.variable} ${sourceSerif.variable}`}
+      suppressHydrationWarning
     >
-      <body>
-        <NextIntlClientProvider>
-          <main>{children}</main>
-        </NextIntlClientProvider>
+      <body className="flex min-h-dvh flex-col">
+        <ThemeProvider>
+          <NextIntlClientProvider>
+            <SkipLink />
+            <SiteHeader />
+            <main id="main-content" tabIndex={-1} className="flex-1 scroll-mt-20">
+              {children}
+            </main>
+            <SiteFooter />
+          </NextIntlClientProvider>
+        </ThemeProvider>
       </body>
     </html>
   )

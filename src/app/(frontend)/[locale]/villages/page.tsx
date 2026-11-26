@@ -27,7 +27,7 @@ export default async function VillagesPage({ params }: Props) {
   })
 
   return (
-    <main>
+    <>
       <section className="py-12 sm:py-16 lg:py-20">
         <Container>
           <div className="max-w-3xl">
@@ -45,6 +45,6 @@ export default async function VillagesPage({ params }: Props) {
           <VillageGrid villages={villages} />
         </Container>
       </section>
-    </main>
+    </>
   )
 }

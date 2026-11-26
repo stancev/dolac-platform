@@ -72,7 +72,7 @@ export default async function PlacesPage({ params, searchParams }: Props) {
   )
 
   return (
-    <main>
+    <>
       <Section>
         <Container>
           <div className="max-w-3xl">
@@ -109,6 +109,6 @@ export default async function PlacesPage({ params, searchParams }: Props) {
           )}
         </Container>
       </section>
-    </main>
+    </>
   )
 }

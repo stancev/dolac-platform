@@ -72,7 +72,7 @@ export default async function VillageDetailPage({ params }: Props) {
   })
 
   return (
-    <main>
+    <>
       <VillageHero village={village} villagesLabel={t('villages')} entityLabel={t('entity')} />
 
       {village.description && (
@@ -97,6 +97,6 @@ export default async function VillageDetailPage({ params }: Props) {
       )}
 
       <RelatedVillages villages={relatedVillages} title={t('otherVillages')} />
-    </main>
+    </>
   )
 }

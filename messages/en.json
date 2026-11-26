@@ -5,7 +5,26 @@
     "description": "Dolac, Gradište and the Bela Palanka section of the Sićevo Gorge."
   },
   "Navigation": {
-    "villages": "Villages"
+    "places": "Places",
+    "routes": "Routes",
+    "villages": "Villages",
+    "map": "Map",
+    "stories": "Stories",
+    "community": "Community",
+    "primaryLabel": "Primary navigation",
+    "language": "Language",
+    "theme": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skipToContent": "Skip to main content"
+  },
+  "Footer": {
+    "description": "A digital atlas of the villages, places, routes and stories of our region.",
+    "explore": "Explore",
+    "navigationLabel": "Footer navigation"
   },
   "Villages": {
     "eyebrow": "OUR VILLAGES",

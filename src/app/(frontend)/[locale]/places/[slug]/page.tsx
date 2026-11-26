@@ -46,7 +46,7 @@ export default async function PlacePage({ params }: Props) {
   }
 
   return (
-    <main>
+    <>
       <Section>
         <Container>
           <nav
@@ -82,6 +82,6 @@ export default async function PlacePage({ params }: Props) {
         village={place.village}
         locale={locale as 'sr' | 'en'}
       />
-    </main>
+    </>
   )
 }

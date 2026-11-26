@@ -1,20 +1,24 @@
-import { test, expect, Page } from '@playwright/test'
+import { test, expect } from '@playwright/test'
 
 test.describe('Frontend', () => {
-  let page: Page
-
-  test.beforeAll(async ({ browser }, testInfo) => {
-    const context = await browser.newContext()
-    page = await context.newPage()
-  })
-
-  test('can go on homepage', async ({ page }) => {
+  test('can open homepage and navigate to places', async ({ page }) => {
     await page.goto('http://localhost:3000')
 
-    await expect(page).toHaveTitle(/Payload Blank Template/)
+    await expect(page).toHaveURL(/\/sr\/?$/)
 
-    const heading = page.locator('h1').first()
+    const navigation = page.getByRole('navigation', {
+      name: 'Glavna navigacija',
+    })
 
-    await expect(heading).toHaveText('Welcome to your new project.')
+    await navigation.getByRole('link', { name: 'Mesta', exact: true }).click()
+
+    await expect(page).toHaveURL(/\/sr\/mesta\/?$/)
+
+    await expect(
+      page.getByRole('heading', {
+        level: 1,
+        name: 'Mesta koja oblikuju ovaj kraj',
+      }),
+    ).toBeVisible()
   })
 })

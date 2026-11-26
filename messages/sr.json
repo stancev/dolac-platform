@@ -5,7 +5,26 @@
     "description": "Dolac, Gradište i belopalanački deo Sićevačke klisure."
   },
   "Navigation": {
-    "villages": "Sela"
+    "places": "Mesta",
+    "routes": "Staze",
+    "villages": "Sela",
+    "map": "Mapa",
+    "stories": "Priče",
+    "community": "Zajednica",
+    "primaryLabel": "Glavna navigacija",
+    "language": "Jezik",
+    "theme": "Tema",
+    "system": "Sistem",
+    "light": "Svetla",
+    "dark": "Tamna",
+    "openMenu": "Otvori meni",
+    "closeMenu": "Zatvori meni",
+    "skipToContent": "Preskoči na sadržaj"
+  },
+  "Footer": {
+    "description": "Digitalni atlas sela, mesta, staza i priča našeg kraja.",
+    "explore": "Istraži",
+    "navigationLabel": "Navigacija u podnožju"
   },
   "Villages": {
     "eyebrow": "NAŠA SELA",
